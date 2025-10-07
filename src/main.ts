@@ -1,5 +1,5 @@
-import { preguntar, limpiarConsola, pausar } from "./utils";
-import { Estado, Tarea } from "./types";
+import { preguntar, limpiarConsola, pausar } from "./utils.js";
+import { Estado, Tarea } from "./types.js";
 
 let tareas: Tarea[] = [];
 

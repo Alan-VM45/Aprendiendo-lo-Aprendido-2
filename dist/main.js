@@ -1,7 +1,6 @@
-import { preguntar, limpiarConsola, pausar } from "./utils";
-import { Estado } from "./types";
+import { preguntar, limpiarConsola, pausar } from "./utils.js";
+import { Estado } from "./types.js";
 let tareas = [];
-// 🧱 Editar tarea
 async function editarTarea(indice) {
     limpiarConsola();
     let t = tareas[indice];
@@ -25,7 +24,6 @@ async function editarTarea(indice) {
     console.log("\n✅ Tarea actualizada con éxito!");
     await pausar();
 }
-// 👁️ Ver detalle de tarea
 async function verDetalleTarea(indice) {
     limpiarConsola();
     const t = tareas[indice];
@@ -41,7 +39,6 @@ async function verDetalleTarea(indice) {
         await editarTarea(indice);
     }
 }
-// 📋 Ver todas las tareas
 async function todasLasTareas() {
     limpiarConsola();
     console.log("=== Todas las Tareas ===\n");
@@ -72,7 +69,6 @@ async function verPorEstado(estado, titulo) {
         }
     }
 }
-// 📂 Menú de ver tareas
 async function verTareas() {
     let opc;
     do {
@@ -110,7 +106,6 @@ async function verTareas() {
         }
     } while (opc !== "6");
 }
-// 🔎 Buscar tarea
 async function buscarTarea() {
     limpiarConsola();
     console.log("=== Buscador de Tareas ===\n");
@@ -129,7 +124,6 @@ async function buscarTarea() {
     }
     await pausar();
 }
-// ➕ Agregar tarea
 async function agregarTarea() {
     limpiarConsola();
     console.log("=== Crear nueva tarea ===\n");
